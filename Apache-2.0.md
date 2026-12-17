@@ -4,7 +4,7 @@ Version 2.0, January 2004
 
 https://apache.org/licenses
 
-## Terms and conditions for use, reproduction, and distribution
+## TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
 ### 1. Definitions
 
