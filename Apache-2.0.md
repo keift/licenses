@@ -76,7 +76,7 @@ Include a copy of the Apache License, typically in a file called LICENSE, in you
 To apply the Apache License to specific files in your work, attach the following boilerplate declaration, replacing the fields enclosed by brackets "[]" with your own identifying information. (Don't include the brackets!) Enclose the text in the appropriate comment syntax for the file format. We also recommend that you include a file or class name and description of purpose on the same "printed page" as the copyright notice for easier identification within third-party archives.
 
 ```
-Copyright © [yyyy] [name of copyright owner]
+Copyright © [year] [author]
 
 Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at <https://apache.org/licenses/LICENSE-2.0>.
 
